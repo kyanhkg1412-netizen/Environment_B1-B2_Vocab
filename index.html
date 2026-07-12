@@ -1,0 +1,1014 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Topic 2: Environment — B1–B2 Vocabulary Practice</title>
+<style>
+:root {
+ --site-primary: #123B8F;
+ --site-primary-hover: #0F327A;
+ --site-primary-active: #0A285F;
+ --site-primary-dark: #081F4D;
+ --site-primary-deep: #061738;
+ --site-primary-soft: #EAF1FF;
+ --site-primary-pale: #F4F7FF;
+ --site-secondary: #2563C7;
+ --site-secondary-hover: #1E52A7;
+ --site-secondary-active: #19458D;
+ --site-secondary-soft: #E8F0FF;
+ --site-accent: #4F8CFF;
+ --site-accent-hover: #3977E8;
+ --site-accent-soft: #EAF2FF;
+ --site-success: #177A45;
+ --site-success-soft: #E9F7EF;
+ --site-danger: #B93832;
+ --site-danger-soft: #FCECEB;
+ --site-warning: #8A5700;
+ --site-warning-soft: #FFF4D8;
+ --site-info: #2457A6;
+ --site-info-soft: #EAF2FF;
+ --site-page: #EDF3FC;
+ --site-page-deep: #DCE7F8;
+ --site-surface: #FFFFFF;
+ --site-surface-soft: #F8FAFF;
+ --site-surface-muted: #EEF3FA;
+ --site-text: #10213F;
+ --site-text-soft: #344563;
+ --site-muted: #62708A;
+ --site-text-on-dark: #FFFFFF;
+ --site-text-on-dark-soft: #DDE8FF;
+ --site-border: #D5E0F0;
+ --site-border-strong: #AFC1DA;
+ --site-border-on-dark: rgba(255, 255, 255, 0.24);
+ --site-focus: #FFBF47;
+ --site-glass-light: rgba(255, 255, 255, 0.72);
+ --site-glass-light-strong: rgba(255, 255, 255, 0.88);
+ --site-glass-blue: rgba(18, 59, 143, 0.72);
+ --site-glass-blue-strong: rgba(8, 31, 77, 0.88);
+ --site-glass-border-light: rgba(255, 255, 255, 0.56);
+ --site-glass-border-blue: rgba(255, 255, 255, 0.20);
+ --site-glass-blur: 16px;
+ --site-glass-saturation: 135%;
+ --site-overlay: rgba(6, 23, 56, 0.68);
+ --site-radius-xs: 6px;
+ --site-radius-sm: 10px;
+ --site-radius-md: 16px;
+ --site-radius-lg: 24px;
+ --site-radius-xl: 32px;
+ --site-radius-pill: 999px;
+ --site-shadow-xs: 0 1px 3px rgba(8, 31, 77, 0.08);
+ --site-shadow-sm: 0 5px 16px rgba(8, 31, 77, 0.10);
+ --site-shadow-md: 0 14px 36px rgba(8, 31, 77, 0.14);
+ --site-shadow-lg: 0 24px 60px rgba(8, 31, 77, 0.18);
+ --site-glass-shadow: 0 16px 40px rgba(8, 31, 77, 0.16);
+ --site-space-1: 0.25rem;
+ --site-space-2: 0.5rem;
+ --site-space-3: 0.75rem;
+ --site-space-4: 1rem;
+ --site-space-5: 1.5rem;
+ --site-space-6: 2rem;
+ --site-space-7: 3rem;
+ --site-space-8: 4rem;
+ --site-content-width: 1180px;
+ --site-reading-width: 760px;
+ --site-header-height: 72px;
+ --site-font-size: 18px;
+ --site-line-height: 1.65;
+ --site-transition-fast: 140ms ease;
+ --site-transition-normal: 220ms ease;
+ --site-transition-slow: 360ms ease;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; font-size: var(--site-font-size); }
+body {
+ margin: 0;
+ min-width: 0;
+ color: var(--site-text);
+ font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+ line-height: var(--site-line-height);
+ background:
+  radial-gradient(circle at 8% 0%, rgba(79, 140, 255, 0.16), transparent 30%),
+  radial-gradient(circle at 92% 8%, rgba(18, 59, 143, 0.13), transparent 32%),
+  linear-gradient(180deg, #F8FAFF 0%, var(--site-page) 45%, #FFFFFF 100%);
+ overflow-x: hidden;
+}
+button, input, select, textarea { font: inherit; }
+a { color: inherit; }
+.skip-link {
+ position: fixed; left: var(--site-space-4); top: -100px; z-index: 1000;
+ padding: var(--site-space-3) var(--site-space-4); background: var(--site-focus);
+ color: var(--site-primary-deep); border-radius: var(--site-radius-sm); font-weight: 800;
+}
+.skip-link:focus { top: var(--site-space-4); }
+:focus-visible { outline: 3px solid var(--site-focus); outline-offset: 3px; }
+.glass-panel {
+ background: var(--site-glass-light); border: 1px solid var(--site-glass-border-light);
+ box-shadow: var(--site-glass-shadow);
+ backdrop-filter: blur(var(--site-glass-blur)) saturate(var(--site-glass-saturation));
+ -webkit-backdrop-filter: blur(var(--site-glass-blur)) saturate(var(--site-glass-saturation));
+}
+.glass-panel--blue {
+ color: var(--site-text-on-dark); background: var(--site-glass-blue);
+ border: 1px solid var(--site-glass-border-blue); box-shadow: var(--site-glass-shadow);
+ backdrop-filter: blur(var(--site-glass-blur)) saturate(var(--site-glass-saturation));
+ -webkit-backdrop-filter: blur(var(--site-glass-blur)) saturate(var(--site-glass-saturation));
+}
+.glass-panel--strong { background: var(--site-glass-light-strong); }
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+ .glass-panel { background: #FFFFFF; }
+ .glass-panel--blue { background: var(--site-primary-dark); }
+}
+.site-header {
+ position: sticky; top: 0; z-index: 100;
+ min-height: var(--site-header-height); background: var(--site-glass-blue-strong);
+}
+.site-header__inner, .site-navigation__inner, .site-container {
+ width: min(100% - 2rem, var(--site-content-width)); margin-inline: auto;
+}
+.site-header__inner {
+ min-height: var(--site-header-height); display: flex; align-items: center;
+ justify-content: space-between; gap: var(--site-space-4); padding-block: var(--site-space-3);
+ flex-wrap: wrap;
+}
+.site-brand { display: flex; align-items: center; gap: var(--site-space-3); min-width: 230px; }
+.site-brand__mark {
+ display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%;
+ background: rgba(255,255,255,.14); border: 1px solid var(--site-border-on-dark); font-size: 1.3rem;
+}
+.site-brand__text { display: grid; line-height: 1.25; }
+.site-brand__name { font-weight: 800; }
+.site-brand__lesson-title { color: var(--site-text-on-dark-soft); font-size: .92rem; }
+.site-header__status { display: flex; align-items: center; gap: var(--site-space-3); flex: 1 1 360px; justify-content: center; }
+.status-pill {
+ min-width: 130px; padding: .45rem .75rem; border: 1px solid var(--site-border-on-dark);
+ border-radius: var(--site-radius-pill); background: rgba(255,255,255,.10); text-align: center; font-weight: 700;
+}
+.header-progress { min-width: 180px; flex: 1 1 220px; max-width: 340px; }
+.header-progress .progress__label { display: flex; justify-content: space-between; color: var(--site-text-on-dark-soft); font-size: .9rem; }
+.progress__track { height: 10px; overflow: hidden; border-radius: var(--site-radius-pill); background: rgba(255,255,255,.2); }
+.progress__fill { height: 100%; width: 0; background: linear-gradient(90deg, var(--site-secondary), var(--site-accent)); transition: width var(--site-transition-normal); }
+.site-header__tools { display: flex; align-items: center; gap: var(--site-space-2); }
+.site-navigation { position: sticky; top: var(--site-header-height); z-index: 90; border-inline: 0; }
+.site-navigation__inner { display: flex; gap: var(--site-space-2); overflow-x: auto; padding-block: var(--site-space-3); scrollbar-width: thin; }
+.nav-link {
+ flex: 0 0 auto; min-height: 44px; display: inline-flex; align-items: center; gap: .4rem;
+ padding: .55rem .9rem; border-radius: var(--site-radius-pill); border: 1px solid var(--site-border-strong);
+ background: var(--site-surface); color: var(--site-primary-dark); text-decoration: none; font-weight: 700;
+ transition: background var(--site-transition-fast), color var(--site-transition-fast), border-color var(--site-transition-fast);
+}
+.nav-link:hover { background: var(--site-primary-soft); }
+.nav-link.is-active { color: white; background: var(--site-primary); border-color: var(--site-primary); }
+.nav-link.is-complete::after { content: "✓"; font-weight: 900; }
+.site-main { padding-bottom: var(--site-space-7); }
+.site-hero { width: min(100% - 2rem, var(--site-content-width)); margin: var(--site-space-6) auto var(--site-space-7); scroll-margin-top: 150px; }
+.site-hero__panel {
+ position: relative; overflow: hidden; border-radius: var(--site-radius-xl); padding: clamp(1.5rem, 4vw, 3rem);
+ background: linear-gradient(135deg, rgba(6,23,56,.95), rgba(18,59,143,.82));
+}
+.site-hero__panel::after {
+ content: ""; position: absolute; width: 260px; height: 260px; right: -80px; bottom: -100px;
+ border-radius: 50%; background: radial-gradient(circle, rgba(79,140,255,.45), transparent 70%); pointer-events: none;
+}
+.hero-grid { position: relative; z-index: 1; display: grid; gap: var(--site-space-6); }
+.hero-copy h1 { margin: 0 0 var(--site-space-3); font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1.08; }
+.hero-copy p { max-width: var(--site-reading-width); margin: 0 0 var(--site-space-5); color: var(--site-text-on-dark-soft); }
+.hero-stats { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: var(--site-space-3); }
+.hero-stat { padding: var(--site-space-4); border-radius: var(--site-radius-md); background: rgba(255,255,255,.1); border: 1px solid var(--site-border-on-dark); }
+.hero-stat strong { display: block; font-size: 1.5rem; }
+.hero-stat span { color: var(--site-text-on-dark-soft); font-size: .9rem; }
+.site-section {
+ width: min(100% - 2rem, var(--site-content-width)); margin: 0 auto var(--site-space-7); scroll-margin-top: 150px;
+}
+.section-header { margin-bottom: var(--site-space-5); }
+.section-eyebrow { display: inline-block; color: var(--site-secondary); font-weight: 800; letter-spacing: .04em; text-transform: uppercase; font-size: .85rem; }
+.section-title { margin: .15rem 0 .35rem; color: var(--site-primary-dark); font-size: clamp(1.5rem, 3vw, 2.25rem); line-height: 1.2; }
+.section-description { max-width: var(--site-reading-width); margin: 0; color: var(--site-text-soft); }
+.site-card, .activity-card {
+ background: var(--site-surface); border: 1px solid var(--site-border); border-radius: var(--site-radius-lg);
+ box-shadow: var(--site-shadow-sm); padding: clamp(1rem, 2.5vw, 1.5rem);
+}
+.site-card--soft { background: var(--site-surface-soft); }
+.site-card--outlined { box-shadow: none; }
+.site-card--highlight { background: var(--site-primary-pale); border-color: var(--site-border-strong); }
+.content-grid, .card-grid, .two-column-grid, .three-column-grid { display: grid; gap: var(--site-space-5); }
+.stack { display: grid; gap: var(--site-space-4); }
+.cluster, .button-group { display: flex; flex-wrap: wrap; align-items: center; gap: var(--site-space-3); }
+.reading-column { max-width: var(--site-reading-width); }
+.scroll-container { overflow-x: auto; }
+.btn {
+ min-height: 44px; border: 1px solid transparent; border-radius: var(--site-radius-sm); padding: .65rem 1rem;
+ display: inline-flex; align-items: center; justify-content: center; gap: .45rem; font-weight: 800; cursor: pointer;
+ transition: background var(--site-transition-fast), transform var(--site-transition-fast), border-color var(--site-transition-fast);
+}
+.btn:hover { transform: translateY(-1px); }
+.btn:active { transform: translateY(0); }
+.btn:disabled { opacity: .55; cursor: not-allowed; transform: none; }
+.btn--primary { color: white; background: var(--site-primary); }
+.btn--primary:hover { background: var(--site-primary-hover); }
+.btn--primary:active { background: var(--site-primary-active); }
+.btn--secondary { color: var(--site-primary); background: var(--site-surface); border-color: var(--site-primary); }
+.btn--secondary:hover { background: var(--site-primary-soft); }
+.btn--accent { color: white; background: var(--site-secondary); }
+.btn--ghost { color: white; background: rgba(255,255,255,.08); border-color: var(--site-border-on-dark); }
+.btn--danger { color: white; background: var(--site-danger); }
+.btn--small { min-height: 44px; padding: .45rem .7rem; }
+.btn--icon { width: 44px; padding: 0; }
+.badge { display: inline-flex; align-items: center; border-radius: var(--site-radius-pill); padding: .3rem .7rem; font-weight: 800; font-size: .88rem; }
+.badge--primary { color: white; background: var(--site-primary); }
+.badge--secondary { color: var(--site-secondary-active); background: var(--site-secondary-soft); }
+.badge--success { color: var(--site-success); background: var(--site-success-soft); }
+.badge--warning { color: var(--site-warning); background: var(--site-warning-soft); }
+.badge--neutral { color: var(--site-text-soft); background: var(--site-surface-muted); }
+.vocab-tools { display: flex; flex-wrap: wrap; gap: var(--site-space-3); margin-bottom: var(--site-space-5); align-items: end; }
+.form-group { display: grid; gap: .35rem; }
+.form-label { display: block; color: var(--site-text); font-weight: 700; }
+.form-help { color: var(--site-muted); font-size: .92rem; }
+.form-control {
+ width: 100%; min-height: 46px; padding: .65rem .75rem; color: var(--site-text); background: #FFFFFF;
+ border: 1px solid var(--site-border-strong); border-radius: var(--site-radius-sm);
+}
+textarea.form-control { min-height: 100px; resize: vertical; }
+.form-control:focus { border-color: var(--site-secondary); box-shadow: 0 0 0 3px rgba(37,99,199,.15); outline: none; }
+.vocab-table { width: 100%; border-collapse: collapse; min-width: 760px; }
+.vocab-table caption { text-align: left; font-weight: 800; color: var(--site-primary-dark); font-size: 1.2rem; margin-bottom: var(--site-space-3); }
+.vocab-table th, .vocab-table td { padding: .8rem; border: 1px solid var(--site-border); text-align: left; vertical-align: top; }
+.vocab-table th { color: white; background: var(--site-primary); }
+.vocab-table tbody tr:nth-child(even) { background: var(--site-surface-soft); }
+.vocab-word { color: var(--site-primary-dark); font-weight: 800; }
+.vocab-example { color: var(--site-text-soft); font-style: italic; }
+.vocab-empty { display: none; padding: var(--site-space-5); text-align: center; color: var(--site-muted); }
+.module-vocabulary .pronunciation-panel {
+ display: grid; gap: var(--site-space-4); margin: 0 0 var(--site-space-5);
+ padding: var(--site-space-4); color: var(--site-text); background: var(--site-primary-pale);
+ border: 1px solid var(--site-border-strong); border-radius: var(--site-radius-md);
+}
+.module-vocabulary .pronunciation-panel__intro { display: flex; align-items: flex-start; gap: var(--site-space-3); }
+.module-vocabulary .pronunciation-panel__icon {
+ display: grid; place-items: center; flex: 0 0 44px; width: 44px; height: 44px;
+ color: white; background: var(--site-primary); border-radius: var(--site-radius-pill); font-size: 1.2rem;
+}
+.module-vocabulary .pronunciation-panel h3 { margin: 0; color: var(--site-primary-dark); font-size: 1.15rem; }
+.module-vocabulary .pronunciation-panel p { margin: .2rem 0 0; color: var(--site-text-soft); }
+.module-vocabulary .pronunciation-controls { display: flex; flex-wrap: wrap; gap: var(--site-space-3); align-items: end; }
+.module-vocabulary .pronunciation-controls .form-group { flex: 1 1 190px; }
+.module-vocabulary .pronunciation-actions { display: flex; flex-wrap: wrap; gap: var(--site-space-2); align-items: center; }
+.module-vocabulary .pronunciation-status {
+ min-height: 1.6em; margin: 0; padding: .55rem .75rem; color: var(--site-info);
+ background: var(--site-info-soft); border-left: 4px solid var(--site-info); border-radius: var(--site-radius-xs);
+}
+.module-vocabulary .pronunciation-status[data-state="speaking"] { color: var(--site-success); background: var(--site-success-soft); border-left-color: var(--site-success); }
+.module-vocabulary .pronunciation-status[data-state="error"] { color: var(--site-danger); background: var(--site-danger-soft); border-left-color: var(--site-danger); }
+.module-vocabulary .vocab-word__term { display: block; color: var(--site-primary-dark); font-weight: 800; }
+.module-vocabulary .vocab-ipa { display: block; margin-top: .2rem; color: var(--site-muted); font-weight: 600; font-size: .92rem; }
+.module-vocabulary .pronunciation-buttons { display: flex; flex-wrap: wrap; gap: .45rem; min-width: 180px; }
+.module-vocabulary .pronunciation-buttons .btn { min-height: 40px; padding: .4rem .65rem; font-size: .92rem; white-space: nowrap; }
+.module-vocabulary .vocab-table tbody tr.is-speaking { background: var(--site-success-soft); box-shadow: inset 4px 0 0 var(--site-success); }
+.module-vocabulary .vocab-table tbody tr.is-speaking .vocab-word__term { color: var(--site-success); }
+
+.activity-list { display: grid; gap: var(--site-space-6); }
+.activity-card { padding: 0; overflow: hidden; }
+.activity-card__header {
+ display: flex; justify-content: space-between; align-items: flex-start; gap: var(--site-space-4);
+ padding: var(--site-space-5); color: white; background: linear-gradient(135deg, var(--site-primary-dark), var(--site-primary));
+}
+.activity-card__header h3 { margin: .15rem 0 .25rem; font-size: clamp(1.2rem, 2vw, 1.5rem); line-height: 1.25; }
+.activity-card__header p { margin: 0; color: var(--site-text-on-dark-soft); }
+.activity-number { color: var(--site-text-on-dark-soft); font-size: .9rem; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; }
+.activity-points { flex: 0 0 auto; background: rgba(255,255,255,.13); color: white; border: 1px solid var(--site-border-on-dark); }
+.activity-note { margin-top: .35rem !important; font-size: .92rem; }
+.activity-card__content { padding: var(--site-space-5); }
+.activity-card__actions { padding: 0 var(--site-space-5) var(--site-space-4); }
+.activity-score { margin: 0 var(--site-space-5) var(--site-space-3); font-weight: 800; color: var(--site-primary-dark); }
+.activity-card__feedback { margin: 0 var(--site-space-5) var(--site-space-5); }
+.question {
+ border: 1px solid var(--site-border); border-radius: var(--site-radius-md); padding: var(--site-space-4); background: var(--site-surface-soft);
+}
+.question-number { color: var(--site-secondary); }
+.option-list { display: grid; gap: var(--site-space-2); margin-top: var(--site-space-3); }
+.option-item {
+ display: flex; align-items: flex-start; gap: var(--site-space-3); padding: .7rem; border: 1px solid var(--site-border);
+ border-radius: var(--site-radius-sm); background: white; cursor: pointer;
+}
+.option-item:hover { border-color: var(--site-secondary); background: var(--site-secondary-soft); }
+.option-item input { margin-top: .35rem; width: 1.1rem; height: 1.1rem; }
+.question-feedback { min-height: 1.4rem; margin-top: var(--site-space-2); font-size: .95rem; font-weight: 700; }
+.question.is-correct { border-color: var(--site-success); background: var(--site-success-soft); }
+.question.is-incorrect { border-color: var(--site-danger); background: var(--site-danger-soft); }
+.question.is-unanswered { border-color: var(--site-warning); background: var(--site-warning-soft); }
+.feedback { border-radius: var(--site-radius-sm); padding: .75rem 1rem; border: 1px solid transparent; }
+.feedback--correct { color: var(--site-success); background: var(--site-success-soft); border-color: rgba(23,122,69,.25); }
+.feedback--incorrect { color: var(--site-danger); background: var(--site-danger-soft); border-color: rgba(185,56,50,.25); }
+.feedback--partial { color: var(--site-warning); background: var(--site-warning-soft); border-color: rgba(138,87,0,.25); }
+.feedback--info { color: var(--site-info); background: var(--site-info-soft); border-color: rgba(36,87,166,.25); }
+.feedback--warning { color: var(--site-warning); background: var(--site-warning-soft); border-color: rgba(138,87,0,.25); }
+.model-answer { margin-top: var(--site-space-3); padding: var(--site-space-3); border-radius: var(--site-radius-sm); background: var(--site-primary-soft); color: var(--site-primary-dark); }
+.learning-goals { margin: 0; padding-left: 1.2rem; }
+.summary-grid { display: grid; gap: var(--site-space-4); }
+.summary-item { padding: var(--site-space-4); border-radius: var(--site-radius-md); background: var(--site-primary-pale); border: 1px solid var(--site-border); }
+.toast-region { position: fixed; right: 1rem; bottom: 1rem; z-index: 300; display: grid; gap: .5rem; width: min(360px, calc(100% - 2rem)); }
+.toast { padding: .8rem 1rem; border-radius: var(--site-radius-sm); color: white; background: var(--site-primary-dark); box-shadow: var(--site-shadow-md); }
+.site-footer {
+ margin-top: var(--site-space-8); padding: var(--site-space-6) var(--site-space-4); color: var(--site-text-on-dark);
+ text-align: center; background: linear-gradient(135deg, var(--site-primary-deep), var(--site-primary));
+ border-top: 1px solid var(--site-border-on-dark);
+}
+.site-footer__copyright { max-width: var(--site-content-width); margin: 0 auto; font-weight: 600; letter-spacing: .01em; }
+.visually-hidden { position: absolute !important; width: 1px !important; height: 1px !important; padding: 0 !important; margin: -1px !important; overflow: hidden !important; clip: rect(0,0,0,0) !important; white-space: nowrap !important; border: 0 !important; }
+.hidden { display: none !important; }
+.text-muted { color: var(--site-muted); }
+.text-center { text-align: center; }
+.full-width { width: 100%; }
+.no-scroll { overflow: hidden; }
+@media (min-width: 600px) {
+ .two-column-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+ .hero-stats { grid-template-columns: repeat(4, minmax(0,1fr)); }
+ .summary-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+}
+@media (min-width: 900px) {
+ .hero-grid { grid-template-columns: 1.45fr .8fr; align-items: center; }
+ .three-column-grid { grid-template-columns: repeat(3, minmax(0,1fr)); }
+ .summary-grid { grid-template-columns: repeat(4, minmax(0,1fr)); }
+}
+@media (min-width: 1200px) {
+ .site-hero__panel { padding: 3.25rem; }
+}
+@media (max-width: 599px) {
+ :root { --site-glass-blur: 10px; }
+ .site-header { position: relative; }
+ .site-navigation { top: 0; }
+ .site-header__inner { align-items: flex-start; }
+ .site-header__status { order: 3; width: 100%; justify-content: flex-start; }
+ .site-header__tools { margin-left: auto; }
+ .status-pill { min-width: 115px; }
+ .activity-card__header { flex-direction: column; }
+ .button-group .btn { width: 100%; }
+ .hero-stats { grid-template-columns: repeat(2, minmax(0,1fr)); }
+ .site-brand__lesson-title { max-width: 210px; }
+ .site-hero, .site-section { scroll-margin-top: 84px; }
+ .module-vocabulary .pronunciation-actions, .module-vocabulary .pronunciation-actions .btn { width: 100%; }
+ .module-vocabulary .pronunciation-buttons { min-width: 0; }
+ .module-vocabulary .pronunciation-buttons .btn { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+ *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+@media print {
+ body { background: white; color: black; }
+ .site-navigation, .site-header__tools, .activity-card__actions, .vocab-tools, .pronunciation-panel, .speak-btn, .toast-region, .skip-link { display: none !important; }
+ .site-header { position: static; color: black; background: white; box-shadow: none; border: 0; }
+ .site-brand__lesson-title, .header-progress .progress__label { color: black; }
+ .site-header__status { display: none; }
+ .site-hero__panel { color: black; background: white; border: 1px solid #999; box-shadow: none; }
+ .hero-copy p, .hero-stat span { color: black; }
+ .hero-stat { background: white; border-color: #999; }
+ .site-card, .activity-card { box-shadow: none; break-inside: avoid; }
+ .activity-card__header { color: black; background: white; border-bottom: 2px solid #333; }
+ .activity-card__header p, .activity-number { color: black; }
+ .activity-points { color: black; background: white; border-color: #777; }
+ .site-footer { color: white; background: var(--site-primary-dark); }
+ .question { break-inside: avoid; }
+ .model-answer.hidden { display: none !important; }
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#site-main">Skip to main content</a>
+<header class="site-header glass-panel glass-panel--blue">
+ <div class="site-header__inner">
+  <div class="site-brand">
+   <span class="site-brand__mark" aria-hidden="true">✦</span>
+   <div class="site-brand__text">
+    <span class="site-brand__name">Interactive Learning</span>
+    <span class="site-brand__lesson-title">Topic 2: Environment — B1–B2 Vocabulary</span>
+   </div>
+  </div>
+  <div class="site-header__status">
+   <div class="status-pill" id="global-score">Score: 0 / 192</div>
+   <div class="header-progress progress">
+    <div class="progress__label"><span>Progress</span><span class="progress__value" id="progress-value">0%</span></div>
+    <div class="progress__track" role="progressbar" aria-label="Overall lesson progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="global-progress">
+     <div class="progress__fill" id="progress-fill"></div>
+    </div>
+   </div>
+  </div>
+  <div class="site-header__tools" aria-label="Lesson tools">
+   <button class="btn btn--ghost btn--icon" type="button" id="font-decrease" aria-label="Decrease text size">A−</button>
+   <button class="btn btn--ghost btn--icon" type="button" id="font-reset" aria-label="Reset text size">A</button>
+   <button class="btn btn--ghost btn--icon" type="button" id="font-increase" aria-label="Increase text size">A+</button>
+   <button class="btn btn--danger btn--small" type="button" id="reset-site">Reset lesson</button>
+  </div>
+ </div>
+</header>
+<nav class="site-navigation glass-panel" aria-label="Main lesson navigation">
+ <div class="site-navigation__inner" id="site-nav"></div>
+</nav>
+<main id="site-main" class="site-main">
+ <section class="site-hero" id="lesson-overview" data-nav-title="Overview">
+  <div class="site-hero__panel glass-panel glass-panel--blue">
+   <div class="hero-grid">
+    <div class="hero-copy">
+     <span class="badge badge--secondary">B1–B2 English • Topic 2</span>
+     <h1>Environment Vocabulary Practice</h1>
+     <p>Study 36 core environment words and terms, listen to pronunciation, then complete 20 varied exercises. Exercise 18 is self-assessed because equivalent rewrites are acceptable.</p>
+     <div class="button-group">
+      <a class="btn btn--accent" href="#vocabulary-bank">Start lesson</a>
+      <button class="btn btn--ghost" type="button" id="print-lesson">Print lesson</button>
+     </div>
+    </div>
+    <div class="hero-stats" aria-label="Lesson summary">
+     <div class="hero-stat"><strong>36</strong><span>target words</span></div>
+     <div class="hero-stat"><strong>20</strong><span>exercises</span></div>
+     <div class="hero-stat"><strong>192</strong><span>auto-scored points</span></div>
+     <div class="hero-stat"><strong>B1–B2</strong><span>language level</span></div>
+    </div>
+   </div>
+  </div>
+ </section>
+ <div id="module-root" class="module-root">
+  <section id="vocabulary-bank" class="site-section module-vocabulary" data-module-id="vocabulary" data-section-id="vocabulary-bank" data-nav-title="Vocabulary">
+   <header class="section-header">
+    <span class="section-eyebrow">Vocabulary Bank</span>
+    <h2 class="section-title">B1 and B2 environment vocabulary</h2>
+    <p class="section-description">Search the bank, filter by level, and use the pronunciation buttons to hear each word or term.</p>
+   </header>
+   <div class="site-card">
+    <div class="vocab-tools">
+     <div class="form-group" style="flex:1 1 280px">
+      <label class="form-label" for="vocab-search">Search vocabulary</label>
+      <input class="form-control" id="vocab-search" type="search" placeholder="Search a word, meaning, or example">
+     </div>
+     <div class="form-group" style="flex:0 1 220px">
+      <label class="form-label" for="vocab-level">Filter by level</label>
+      <select class="form-control" id="vocab-level">
+       <option value="all">All levels</option><option value="B1">B1 only</option><option value="B2">B2 only</option>
+      </select>
+     </div>
+    </div>
+    <section class="pronunciation-panel" aria-labelledby="pronunciation-title">
+     <div class="pronunciation-panel__intro">
+      <span class="pronunciation-panel__icon" aria-hidden="true">🔊</span>
+      <div>
+       <h3 id="pronunciation-title">Pronunciation practice</h3>
+       <p>Choose an accent and speed. Use <strong>Word</strong> for the target item or <strong>Example</strong> to hear it in context.</p>
+      </div>
+     </div>
+     <div class="pronunciation-controls">
+      <div class="form-group">
+       <label class="form-label" for="pronunciation-accent">English accent</label>
+       <select class="form-control" id="pronunciation-accent">
+        <option value="en-GB">British English</option>
+        <option value="en-US">American English</option>
+       </select>
+      </div>
+      <div class="form-group">
+       <label class="form-label" for="pronunciation-speed">Speaking speed</label>
+       <select class="form-control" id="pronunciation-speed">
+        <option value="0.65">Very slow</option>
+        <option value="0.78">Slow</option>
+        <option value="0.88" selected>Practice speed</option>
+        <option value="1">Natural speed</option>
+       </select>
+      </div>
+      <div class="pronunciation-actions" aria-label="Pronunciation playback controls">
+       <button class="btn btn--primary" type="button" id="pronunciation-play-visible">▶ Play visible words</button>
+       <button class="btn btn--secondary" type="button" id="pronunciation-stop">■ Stop</button>
+      </div>
+     </div>
+     <p class="pronunciation-status" id="pronunciation-status" data-state="idle" role="status" aria-live="polite">Ready. Select a pronunciation button in the vocabulary bank.</p>
+    </section>
+    <div id="vocab-tables"></div>
+    <div class="vocab-empty" id="vocab-empty">No vocabulary items match your search.</div>
+   </div>
+  </section>
+  <section id="practice-1-5" class="site-section module-vocabulary" data-module-id="vocabulary" data-section-id="practice-1-5" data-nav-title="Exercises 1–5" data-required="ex1,ex2,ex3,ex4,ex5">
+   <header class="section-header"><span class="section-eyebrow">Practice Set 1</span><h2 class="section-title">Exercises 1–5</h2><p class="section-description">Build recognition of meanings, definitions, and parts of speech.</p></header>
+   <div class="activity-list" id="activities-1-5"></div>
+  </section>
+  <section id="practice-6-10" class="site-section module-vocabulary" data-module-id="vocabulary" data-section-id="practice-6-10" data-nav-title="Exercises 6–10" data-required="ex6,ex7,ex8,ex9,ex10">
+   <header class="section-header"><span class="section-eyebrow">Practice Set 2</span><h2 class="section-title">Exercises 6–10</h2><p class="section-description">Apply vocabulary in sentences and distinguish closely related words.</p></header>
+   <div class="activity-list" id="activities-6-10"></div>
+  </section>
+  <section id="practice-11-15" class="site-section module-vocabulary" data-module-id="vocabulary" data-section-id="practice-11-15" data-nav-title="Exercises 11–15" data-required="ex11,ex12,ex13,ex14,ex15">
+   <header class="section-header"><span class="section-eyebrow">Practice Set 3</span><h2 class="section-title">Exercises 11–15</h2><p class="section-description">Correct mistakes, compare meanings, organise vocabulary, and complete logical sentences.</p></header>
+   <div class="activity-list" id="activities-11-15"></div>
+  </section>
+  <section id="practice-16-20" class="site-section module-vocabulary" data-module-id="vocabulary" data-section-id="practice-16-20" data-nav-title="Exercises 16–20" data-required="ex16,ex17,ex18,ex19,ex20">
+   <header class="section-header"><span class="section-eyebrow">Practice Set 4</span><h2 class="section-title">Exercises 16–20</h2><p class="section-description">Use vocabulary in a report, dialogues, rewrites, definitions, and spelling practice.</p></header>
+   <div class="activity-list" id="activities-16-20"></div>
+  </section>
+  <section id="lesson-summary" class="site-section module-vocabulary" data-module-id="vocabulary" data-section-id="lesson-summary" data-nav-title="Summary">
+   <header class="section-header"><span class="section-eyebrow">Review</span><h2 class="section-title">Learning goals</h2><p class="section-description">Use this checklist to review what you have practised.</p></header>
+   <div class="site-card site-card--highlight">
+    <div class="summary-grid">
+     <div class="summary-item"><strong>Recognise</strong><br><span class="text-muted">36 environment words and terms.</span></div>
+     <div class="summary-item"><strong>Differentiate</strong><br><span class="text-muted">Related items such as pollution and pollutant.</span></div>
+     <div class="summary-item"><strong>Apply</strong><br><span class="text-muted">Vocabulary accurately in B1–B2 contexts.</span></div>
+     <div class="summary-item"><strong>Review</strong><br><span class="text-muted">Use feedback and model answers to improve.</span></div>
+    </div>
+   </div>
+  </section>
+ </div>
+</main>
+<footer class="site-footer"><p class="site-footer__copyright">© Center for Foreign Languages - Can Tho University</p></footer>
+<div id="site-toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+<noscript><div class="site-card" style="margin:1rem">This interactive lesson requires JavaScript to display the vocabulary and exercises.</div></noscript>
+<script>
+const VOCAB_DATA = {"B1":[["climate change","noun phrase","biến đổi khí hậu","Climate change affects weather patterns and natural habitats."],["conserve","verb","bảo tồn; tiết kiệm","We need to conserve water during the dry season."],["deforestation","noun","nạn phá rừng","Deforestation destroys habitats and increases carbon emissions."],["drought","noun","hạn hán","The drought caused crops to fail across the region."],["eco-friendly","adjective","thân thiện với môi trường","Many shoppers choose eco-friendly bags."],["emission","noun","khí thải; sự phát thải","Vehicle emissions contribute to air pollution."],["global warming","noun phrase","sự nóng lên toàn cầu","Global warming is causing sea levels to rise."],["habitat","noun","môi trường sống của động, thực vật","Wetlands provide an important habitat for birds."],["litter","noun","rác vứt bừa bãi","Volunteers collected litter from the beach."],["natural resources","noun phrase","tài nguyên thiên nhiên","Water, forests, and minerals are natural resources."],["organic","adjective","hữu cơ; không dùng hóa chất tổng hợp","Organic farming can reduce chemical use."],["pollution","noun","sự ô nhiễm","Air pollution is a major problem in large cities."],["protect","verb","bảo vệ","Laws can protect endangered animals."],["recycle","verb","tái chế","We should recycle paper, glass, and metal."],["renewable energy","noun phrase","năng lượng tái tạo","Solar power is a form of renewable energy."],["waste","noun","chất thải; sự lãng phí","The factory must reduce the waste it produces."]],"B2":[["biodegradable","adjective","phân hủy sinh học được","These containers are made from biodegradable materials."],["carbon footprint","noun phrase","dấu chân carbon; lượng khí thải carbon","Flying frequently increases your carbon footprint."],["carbon neutral","adjective","trung hòa carbon","The company aims to become carbon neutral by 2030."],["climate resilience","noun phrase","khả năng chống chịu khí hậu","Better drainage can improve a city’s climate resilience."],["contamination","noun","sự nhiễm bẩn; sự ô nhiễm","Water contamination can cause serious illness."],["depletion","noun","sự cạn kiệt","Groundwater depletion threatens farming communities."],["eco-conscious","adjective","có ý thức bảo vệ môi trường","Eco-conscious consumers often avoid single-use products."],["ecosystem","noun","hệ sinh thái","A healthy ecosystem supports many species."],["endangered","adjective","bị đe dọa tuyệt chủng","The turtle is endangered because of habitat loss."],["environmental degradation","noun phrase","sự suy thoái môi trường","Mining can cause severe environmental degradation."],["environmental impact","noun phrase","tác động môi trường","The project’s environmental impact must be assessed."],["environmentalist","noun","nhà hoạt động môi trường","The environmentalist spoke about protecting wetlands."],["greenhouse gas","noun phrase","khí nhà kính","Carbon dioxide is a major greenhouse gas."],["landfill","noun","bãi chôn lấp rác","Too much household waste ends up in landfill."],["pollutant","noun","chất gây ô nhiễm","The factory released a dangerous pollutant into the river."],["reservoir","noun","hồ chứa","The reservoir supplies drinking water to the city."],["sustainability","noun","sự bền vững","Sustainability requires long-term planning."],["toxic","adjective","độc hại","Toxic chemicals can damage soil and water."],["urbanization","noun","đô thị hóa","Rapid urbanization can reduce green space."],["wildlife","noun","động vật hoang dã","The national park is home to diverse wildlife."]]};
+const PRONUNCIATION_DATA = {"climate change":"/ˈklaɪmət tʃeɪndʒ/","conserve":"/kənˈsɜːv/","deforestation":"/ˌdiːfɒrɪˈsteɪʃən/","drought":"/draʊt/","eco-friendly":"/ˌiːkəʊ ˈfrendli/","emission":"/ɪˈmɪʃən/","global warming":"/ˌɡləʊbəl ˈwɔːmɪŋ/","habitat":"/ˈhæbɪtæt/","litter":"/ˈlɪtə/","natural resources":"/ˌnætʃrəl rɪˈzɔːsɪz/","organic":"/ɔːˈɡænɪk/","pollution":"/pəˈluːʃən/","protect":"/prəˈtekt/","recycle":"/ˌriːˈsaɪkəl/","renewable energy":"/rɪˌnjuːəbəl ˈenədʒi/","waste":"/weɪst/","biodegradable":"/ˌbaɪəʊdɪˈɡreɪdəbəl/","carbon footprint":"/ˌkɑːbən ˈfʊtprɪnt/","carbon neutral":"/ˌkɑːbən ˈnjuːtrəl/","climate resilience":"/ˈklaɪmət rɪˈzɪliəns/","contamination":"/kənˌtæmɪˈneɪʃən/","depletion":"/dɪˈpliːʃən/","eco-conscious":"/ˌiːkəʊ ˈkɒnʃəs/","ecosystem":"/ˈiːkəʊsɪstəm/","endangered":"/ɪnˈdeɪndʒəd/","environmental degradation":"/ɪnˌvaɪrənˈmentəl ˌdeɡrəˈdeɪʃən/","environmental impact":"/ɪnˌvaɪrənˈmentəl ˈɪmpækt/","environmentalist":"/ɪnˌvaɪrənˈmentəlɪst/","greenhouse gas":"/ˈɡriːnhaʊs ɡæs/","landfill":"/ˈlændfɪl/","pollutant":"/pəˈluːtənt/","reservoir":"/ˈrezəvwɑː/","sustainability":"/səˌsteɪnəˈbɪləti/","toxic":"/ˈtɒksɪk/","urbanization":"/ˌɜːbənaɪˈzeɪʃən/","wildlife":"/ˈwaɪldlaɪf/"};
+const ACTIVITY_DATA = [{"id":"ex1","num":1,"title":"Match B1 words with Vietnamese meanings","instructions":"Choose the correct meaning for each word.","type":"select","possible":8,"choices":[["A","A. rác vứt bừa bãi"],["B","B. sự phát thải; khí thải"],["C","C. hạn hán"],["D","D. thân thiện với môi trường"],["E","E. biến đổi khí hậu"],["F","F. bảo tồn; tiết kiệm"],["G","G. nạn phá rừng"],["H","H. môi trường sống của động, thực vật"]],"items":[["climate change","E"],["conserve","F"],["deforestation","G"],["drought","C"],["eco-friendly","D"],["emission","B"],["habitat","H"],["litter","A"]]},{"id":"ex2","num":2,"title":"Match B1 words with definitions","instructions":"Choose the correct definition for each word.","type":"select","possible":8,"choices":[["A","A. energy from sources that are naturally replaced"],["B","B. unwanted materials produced by homes or industry"],["C","C. harmful substances in air, water, or soil"],["D","D. useful materials and substances found in nature"],["E","E. grown or produced without synthetic chemicals"],["F","F. turn used materials into new products"],["G","G. the increase in the Earth’s average temperature"],["H","H. keep someone or something safe from harm"]],"items":[["global warming","G"],["natural resources","D"],["organic","E"],["pollution","C"],["protect","H"],["recycle","F"],["renewable energy","A"],["waste","B"]]},{"id":"ex3","num":3,"title":"Match B2 words with Vietnamese meanings","instructions":"Choose the correct Vietnamese meaning.","type":"select","possible":10,"choices":[["A","A. sự suy thoái môi trường"],["B","B. khả năng chống chịu khí hậu"],["C","C. có ý thức bảo vệ môi trường"],["D","D. sự cạn kiệt"],["E","E. hệ sinh thái"],["F","F. trung hòa carbon"],["G","G. sự nhiễm bẩn; sự ô nhiễm"],["H","H. phân hủy sinh học được"],["I","I. bị đe dọa tuyệt chủng"],["J","J. dấu chân carbon"]],"items":[["biodegradable","H"],["carbon footprint","J"],["carbon neutral","F"],["climate resilience","B"],["contamination","G"],["depletion","D"],["eco-conscious","C"],["ecosystem","E"],["endangered","I"],["environmental degradation","A"]]},{"id":"ex4","num":4,"title":"Match B2 words with definitions","instructions":"Choose the correct definition for each word.","type":"select","possible":10,"choices":[["A","A. a person who campaigns to protect the environment"],["B","B. animals living in their natural conditions"],["C","C. the growth and development of towns and cities"],["D","D. the effect an activity or project has on the environment"],["E","E. a place where waste is buried"],["F","F. a substance that makes air, water, or soil dirty"],["G","G. responsible use of resources for the long term"],["H","H. a gas that traps heat in the atmosphere"],["I","I. poisonous or harmful"],["J","J. a large lake or storage area for water"]],"items":[["environmental impact","D"],["environmentalist","A"],["greenhouse gas","H"],["landfill","E"],["pollutant","F"],["reservoir","J"],["sustainability","G"],["toxic","I"],["urbanization","C"],["wildlife","B"]]},{"id":"ex5","num":5,"title":"Identify the part of speech","instructions":"Choose N, V, or ADJ for each vocabulary item.","type":"select","possible":12,"choices":[["N","N — noun"],["V","V — verb"],["ADJ","ADJ — adjective"]],"items":[["conserve","V"],["pollution","N"],["eco-friendly","ADJ"],["recycle","V"],["emission","N"],["organic","ADJ"],["biodegradable","ADJ"],["contamination","N"],["eco-conscious","ADJ"],["environmentalist","N"],["toxic","ADJ"],["protect","V"]]},{"id":"ex6","num":6,"title":"Choose the best vocabulary item","instructions":"Choose the best answer for each sentence.","type":"mcq","possible":10,"items":[["Stricter standards are intended to reduce vehicle _____.",[["A","emissions"],["B","habitats"],["C","reservoirs"],["D","wildlife"]],"A"],["A long period with very little or no rain is a _____.",[["A","landfill"],["B","drought"],["C","pollutant"],["D","footprint"]],"B"],["A material that decomposes naturally is _____.",[["A","endangered"],["B","toxic"],["C","biodegradable"],["D","carbon neutral"]],"C"],["The natural home of a plant or animal is its _____.",[["A","habitat"],["B","waste"],["C","climate"],["D","impact"]],"A"],["A company with no net carbon emissions is _____.",[["A","eco-conscious"],["B","carbon neutral"],["C","renewable"],["D","endangered"]],"B"],["Chemicals that can poison living things are _____.",[["A","organic"],["B","toxic"],["C","neutral"],["D","sustainable"]],"B"],["A large lake used to store water is a _____.",[["A","reservoir"],["B","ecosystem"],["C","landfill"],["D","emission"]],"A"],["The permanent removal of large areas of forest is _____.",[["A","urbanization"],["B","contamination"],["C","deforestation"],["D","conservation"]],"C"],["Forests, minerals, and water are _____.",[["A","natural resources"],["B","greenhouse gases"],["C","carbon footprints"],["D","pollutants"]],"A"],["A person who campaigns to protect nature is an _____.",[["A","environmental impact"],["B","environmentalist"],["C","ecosystem"],["D","emission"]],"B"]]},{"id":"ex7","num":7,"title":"Complete the B1 sentences","instructions":"Type one word or term from the vocabulary bank in each blank.","note":"Use each target item once.","type":"text","possible":10,"items":[["During a water shortage, families should _____ water.",["conserve"]],["Solar and wind are forms of _____.",["renewable energy"]],["Scientists warn that _____ is changing rainfall patterns.",["climate change"]],["The national park uses strict laws to _____ rare birds.",["protect"]],["Farmers lost their crops after several months of _____.",["drought"]],["Please pick up any _____ you see on the beach.",["litter"]],["The supermarket sells _____ vegetables grown without synthetic pesticides.",["organic"]],["Reusable bottles are an _____ alternative to single-use plastic.",["eco-friendly"]],["Rising average temperatures are evidence of _____.",["global warming"]],["Schools collect paper and cans so that students can _____ them.",["recycle"]]]},{"id":"ex8","num":8,"title":"Complete the B2 sentences","instructions":"Type one word or term from the vocabulary bank in each blank.","note":"Use each target item once.","type":"text","possible":10,"items":[["Frequent air travel can greatly increase a person’s _____.",["carbon footprint"]],["Destroying wetlands can damage an entire _____.",["ecosystem"]],["Illegal hunting has left several species _____.",["endangered"]],["Chemical _____ made the well water unsafe to drink.",["contamination"]],["Better drainage and flood barriers improve a city’s _____.",["climate resilience"]],["Overuse of groundwater leads to resource _____.",["depletion"]],["Long-term planning is essential for environmental _____.",["sustainability"]],["Much household rubbish is still sent to _____.",["landfill"]],["Rapid _____ often replaces farmland with buildings.",["urbanization"]],["Soil erosion and habitat loss are signs of _____.",["environmental degradation"]]]},{"id":"ex9","num":9,"title":"Distinguish related vocabulary","instructions":"Choose the more precise word or term.","type":"mcq","possible":10,"items":[["The factory released a harmful _____ into the river.",[["A","pollution"],["B","pollutant"]],"B"],["Traffic is a major source of air _____.",[["A","pollution"],["B","pollutant"]],"A"],["Carbon dioxide is a _____ that traps heat.",[["A","greenhouse gas"],["B","emission"]],"A"],["Exhaust from one vehicle is an _____.",[["A","emission"],["B","ecosystem"]],"A"],["The forest provides a _____ for orangutans.",[["A","habitat"],["B","ecosystem"]],"A"],["A coral reef is a complex _____ containing many species.",[["A","habitat"],["B","ecosystem"]],"B"],["Rubbish left on a pavement is _____.",[["A","litter"],["B","waste"]],"A"],["Unwanted material from a factory is industrial _____.",[["A","litter"],["B","waste"]],"B"],["Your travel and energy choices affect your _____.",[["A","carbon footprint"],["B","environmental impact"]],"A"],["Before approving the dam, experts studied its _____.",[["A","carbon footprint"],["B","environmental impact"]],"B"]]},{"id":"ex10","num":10,"title":"Build the correct word form","instructions":"Complete each sentence using the word in capitals.","type":"text","possible":10,"items":[["Air _____ in major cities can harm human health. (POLLUTE)",["pollution"]],["The government introduced limits on vehicle _____. (EMIT)",["emissions"]],["Tests confirmed chemical _____ of the river. (CONTAMINATE)",["contamination"]],["Rapid _____ has increased the demand for housing. (URBAN)",["urbanization"]],["The plan focuses on long-term environmental _____. (SUSTAIN)",["sustainability"]],["An _____ spoke to students about protecting wildlife. (ENVIRONMENT)",["environmentalist"]],["These food containers are fully _____. (BIODEGRADE)",["biodegradable"]],["Several dangerous _____ were detected in the water. (POLLUTE)",["pollutants"]],["Mining has caused serious environmental _____. (DEGRADE)",["degradation"]],["Wind is a _____ source of energy. (RENEW)",["renewable"]]]},{"id":"ex11","num":11,"title":"Correct the vocabulary mistake","instructions":"Type the correct vocabulary item for each sentence.","type":"text","possible":10,"items":[["The city built a reservoir where household rubbish is buried.",["landfill"]],["Solar and wind are examples of pollution.",["renewable energy"]],["The factory released an endangered chemical into the river.",["toxic"]],["The wetland is an important emission for migratory birds.",["habitat"]],["During the drought, residents should recycle water carefully.",["conserve"]],["Rapid wildlife has caused the city to spread into farmland.",["urbanization"]],["A pollutant is a person who campaigns to protect the environment.",["environmentalist"]],["Packaging that breaks down naturally is carbon neutral.",["biodegradable"]],["A species at risk of extinction is eco-conscious.",["endangered"]],["The rapid sustainability of groundwater is a serious problem.",["depletion"]]]},{"id":"ex12","num":12,"title":"Choose the closest meaning","instructions":"Choose the option closest in meaning to the target word.","type":"mcq","possible":10,"items":[["What is the closest meaning of “conserve”?",[["A","use carefully and protect"],["B","throw away quickly"],["C","pollute heavily"],["D","measure accurately"]],"A"],["What is the closest meaning of “depletion”?",[["A","a rapid increase"],["B","gradual reduction or exhaustion"],["C","complete protection"],["D","urban development"]],"B"],["What is the closest meaning of “eco-conscious”?",[["A","aware of environmental effects"],["B","unable to decompose"],["C","harmful to wildlife"],["D","producing no waste"]],"A"],["What is the closest meaning of “toxic”?",[["A","renewable"],["B","poisonous"],["C","organic"],["D","limited"]],"B"],["What is the closest meaning of “sustainability”?",[["A","short-term profit"],["B","long-term responsible use"],["C","city expansion"],["D","water storage"]],"B"],["What is the closest meaning of “contamination”?",[["A","making something impure or unsafe"],["B","protecting a natural area"],["C","reducing energy use"],["D","measuring emissions"]],"A"],["What is the closest meaning of “endangered”?",[["A","at risk of extinction"],["B","common everywhere"],["C","able to recover quickly"],["D","grown without chemicals"]],"A"],["What is the closest meaning of “urbanization”?",[["A","growth of towns and cities"],["B","loss of forests only"],["C","protection of reservoirs"],["D","production of energy"]],"A"],["What is the closest meaning of “environmental degradation”?",[["A","worsening of the natural environment"],["B","improvement in public transport"],["C","measurement of rainfall"],["D","recovery of endangered species"]],"A"],["What is the closest meaning of “biodegradable”?",[["A","able to break down naturally"],["B","free from carbon emissions"],["C","made only from metal"],["D","dangerous to touch"]],"A"]]},{"id":"ex13","num":13,"title":"Complete the meaning contrasts","instructions":"Type a target vocabulary item in each blank.","type":"text","possible":8,"items":[["harmful to the environment ↔ _____",["eco-friendly"]],["harmless ↔ _____",["toxic"]],["waste resources ↔ _____ resources",["conserve"]],["damage wildlife ↔ _____ wildlife",["protect"]],["non-biodegradable ↔ _____",["biodegradable"]],["resource abundance ↔ resource _____",["depletion"]],["safe from extinction ↔ _____",["endangered"]],["high-carbon operation ↔ _____ operation",["carbon neutral"]]]},{"id":"ex14","num":14,"title":"Sort vocabulary into categories","instructions":"Choose the correct category for each item.","type":"select","possible":16,"choices":[["A","Problems / processes"],["B","Solutions / actions"],["C","Nature / water systems"],["D","Attitudes / people / measurement"]],"items":[["deforestation","A"],["drought","A"],["contamination","A"],["environmental degradation","A"],["conserve","B"],["protect","B"],["recycle","B"],["renewable energy","B"],["habitat","C"],["ecosystem","C"],["reservoir","C"],["wildlife","C"],["eco-friendly","D"],["eco-conscious","D"],["environmentalist","D"],["carbon footprint","D"]]},{"id":"ex15","num":15,"title":"Match the sentence halves","instructions":"Choose the ending that completes each sentence logically.","type":"select","possible":10,"choices":[["A","A. helps endangered species survive."],["B","B. can reduce green space around cities."],["C","C. may remain there for many years."],["D","D. can respond better to floods and heatwaves."],["E","E. avoids many synthetic chemicals."],["F","F. indicates high greenhouse gas emissions."],["G","G. balances present needs with future resources."],["H","H. it will break down naturally."],["I","I. can replace fossil-fuel power."],["J","J. drinking water may become unsafe."]],"items":[["Because the packaging is biodegradable,","H"],["A city with strong climate resilience","D"],["If toxic pollutants enter a reservoir,","J"],["Protecting habitats","A"],["Rapid urbanization","B"],["A large carbon footprint","F"],["Organic farming","E"],["Renewable energy","I"],["Waste sent to landfill","C"],["Environmental sustainability","G"]]},{"id":"ex16","num":16,"title":"Complete the green campus report","instructions":"Type the correct word or term in each blank.","note":"Use each target item once.","type":"text","possible":10,"items":[["Our university recently reviewed its (1) _____.",["environmental impact"]],["Transport was the largest source of (2) _____.",["emissions"]],["Staff and students measured their personal (3) _____.",["carbon footprint"]],["Solar panels increased the campus use of (4) _____.",["renewable energy"]],["Recycling stations reduced the amount of (5) _____.",["waste"]],["Less rubbish was sent to (6) _____.",["landfill"]],["These changes lowered local air (7) _____.",["pollution"]],["They encouraged more (8) _____ behaviour.",["eco-conscious"]],["The long-term goal is to become (9) _____.",["carbon neutral"]],["The university is making (10) _____ central to future planning.",["sustainability"]]]},{"id":"ex17","num":17,"title":"Complete the mini-dialogues","instructions":"Type the most suitable word or term in each blank.","note":"Use each target item once.","type":"text","possible":10,"items":[["Speaker 1: Where does the city store most of its drinking water? Speaker 2: In a large _____ outside the city.",["reservoir"]],["Speaker 1: Why are the crops failing? Speaker 2: The region has experienced a severe _____.",["drought"]],["Speaker 1: What can visitors see in the national park? Speaker 2: A wide variety of _____.",["wildlife"]],["Speaker 1: What should we do during the water shortage? Speaker 2: We should _____ as much water as possible.",["conserve"]],["Speaker 1: What is happening when large forest areas are cleared? Speaker 2: That process is called _____.",["deforestation"]],["Speaker 1: What type of gas is methane? Speaker 2: It is a powerful _____.",["greenhouse gas"]],["Speaker 1: Why did you choose this bag? Speaker 2: Because it is _____ and can break down naturally.",["biodegradable"]],["Speaker 1: What caused the fish to die? Speaker 2: A dangerous _____ entered the river.",["pollutant"]],["Speaker 1: Why must the coral reef be protected? Speaker 2: It is a complex _____ supporting many species.",["ecosystem"]],["Speaker 1: Who is speaking at the school event? Speaker 2: A well-known _____.",["environmentalist"]]]},{"id":"ex18","num":18,"title":"Rewrite with the target vocabulary","instructions":"Rewrite each sentence using the target word or term. Then compare your work with the suggested answers.","note":"Equivalent wording is acceptable when the target vocabulary is accurate and the original meaning is preserved.","type":"writing","possible":0,"items":[["The region had almost no rain for six months. (drought)","The region experienced a six-month drought."],["Large areas of forest are being removed. (deforestation)","Deforestation is occurring across large areas."],["This container can break down naturally. (biodegradable)","This container is biodegradable."],["The company produces no net carbon emissions. (carbon neutral)","The company is carbon neutral."],["The national park contains many wild animals. (wildlife)","The national park is home to diverse wildlife."],["The town stores drinking water in a large artificial lake. (reservoir)","The town stores drinking water in a reservoir."],["A campaigner for nature spoke at the meeting. (environmentalist)","An environmentalist spoke at the meeting."],["The project significantly affects the natural world. (environmental impact)","The project has a significant environmental impact."]]},{"id":"ex19","num":19,"title":"Guess the vocabulary item","instructions":"Read each clue and type the correct word or term.","type":"text","possible":10,"items":[["A gas, such as carbon dioxide or methane, that traps heat in the atmosphere.",["greenhouse gas"]],["A harmful substance that makes air, water, or soil dirty.",["pollutant"]],["The responsible use of resources so they remain available in the future.",["sustainability"]],["The total amount of carbon emissions caused by a person, product, or activity.",["carbon footprint"]],["A community of living things and the physical environment around them.",["ecosystem"]],["The gradual using up or reduction of a resource.",["depletion"]],["Poisonous or very harmful to living things.",["toxic"]],["The growth and expansion of towns and cities.",["urbanization"]],["Rubbish left carelessly in a public place.",["litter"]],["Energy from sources that are naturally replaced, such as wind and sunlight.",["renewable energy"]]]},{"id":"ex20","num":20,"title":"Restore the missing vowels","instructions":"Complete each environment word or term.","type":"text","possible":10,"items":[["p _ l l _ t _ _ n",["pollution"]],["r _ c _ c l _",["recycle"]],["h _ b _ t _ t",["habitat"]],["_ m _ s s _ _ n",["emission"]],["c l _ m _ t _  c h _ n g _",["climate change"]],["_ c _ s y s t _ m",["ecosystem"]],["l _ n d f _ l l",["landfill"]],["w _ l d l _ f _",["wildlife"]],["r _ s _ r v _ _ r",["reservoir"]],["s _ s t _ _ n _ b _ l _ t y",["sustainability"]]]}];
+
+const LearningSite = {
+ state: {
+  score: { activities: {}, earned: 0, possible: 0 },
+  progress: { requiredItems: [], completedItems: new Set() },
+  preferences: { fontScale: 1, pronunciationLang: 'en-GB', pronunciationRate: 0.88 },
+  activeSection: null
+ },
+ modules: {},
+ registeredModules: {},
+ storagePrefix: 'interactive-learning-site:',
+ registerModule(module) { this.registeredModules[module.id] = module; },
+ init() {
+  Object.values(this.registeredModules).forEach(module => { try { if (module.init) module.init(); } catch (error) { this.showToast('A lesson module could not be initialised.'); } });
+  this.initialiseNavigation();
+  this.initialiseScore();
+  this.initialiseProgress();
+  this.initialiseFontControls();
+  this.initialiseSpeech();
+  this.loadState();
+  this.updateScore();
+  this.updateProgress();
+ },
+ initialiseNavigation() {
+  const nav = document.getElementById('site-nav');
+  const sections = Array.from(document.querySelectorAll('[data-nav-title]'));
+  sections.forEach(section => {
+   const link = document.createElement('a');
+   link.className = 'nav-link';
+   link.href = '#' + section.id;
+   link.dataset.sectionId = section.id;
+   link.dataset.baseLabel = section.dataset.navTitle;
+   link.textContent = section.dataset.navTitle;
+   nav.appendChild(link);
+  });
+  const setActive = id => {
+   this.state.activeSection = id;
+   document.querySelectorAll('.nav-link').forEach(link => link.classList.toggle('is-active', link.dataset.sectionId === id));
+  };
+  if ('IntersectionObserver' in window) {
+   const observer = new IntersectionObserver(entries => {
+    const visible = entries.filter(entry => entry.isIntersecting).sort((a,b) => b.intersectionRatio - a.intersectionRatio)[0];
+    if (visible) setActive(visible.target.id);
+   }, { rootMargin: '-25% 0px -60% 0px', threshold: [0.05, .25, .5] });
+   sections.forEach(section => observer.observe(section));
+  } else {
+   setActive('lesson-overview');
+  }
+ },
+ initialiseScore() {
+  let possible = 0;
+  document.querySelectorAll('.activity-card[data-possible]').forEach(card => { possible += Number(card.dataset.possible || 0); });
+  this.state.score.possible = possible;
+ },
+ initialiseProgress() {
+  this.state.progress.requiredItems = ACTIVITY_DATA.map(activity => activity.id);
+ },
+ initialiseFontControls() {
+  const apply = scale => {
+   const bounded = Math.min(1.25, Math.max(.9, scale));
+   this.state.preferences.fontScale = bounded;
+   document.documentElement.style.fontSize = (18 * bounded) + 'px';
+   this.saveState();
+  };
+  document.getElementById('font-decrease').addEventListener('click', () => apply(this.state.preferences.fontScale - .05));
+  document.getElementById('font-reset').addEventListener('click', () => apply(1));
+  document.getElementById('font-increase').addEventListener('click', () => apply(this.state.preferences.fontScale + .05));
+ },
+ initialiseSpeech() {
+  const accent = document.getElementById('pronunciation-accent');
+  const speed = document.getElementById('pronunciation-speed');
+  if (accent) accent.value = this.state.preferences.pronunciationLang;
+  if (speed) speed.value = String(this.state.preferences.pronunciationRate);
+  const syncPreferences = () => {
+   if (accent) this.state.preferences.pronunciationLang = accent.value;
+   if (speed) this.state.preferences.pronunciationRate = Number(speed.value) || 0.88;
+   this.saveState();
+  };
+  if (accent) accent.addEventListener('change', syncPreferences);
+  if (speed) speed.addEventListener('change', syncPreferences);
+  if ('speechSynthesis' in window) {
+   const refreshVoices = () => { this.state.preferences.availableVoices = window.speechSynthesis.getVoices(); };
+   refreshVoices();
+   window.speechSynthesis.addEventListener('voiceschanged', refreshVoices);
+  }
+  document.addEventListener('click', event => {
+   const button = event.target.closest('.speak-btn');
+   if (button) {
+    const row = button.closest('tr');
+    this.speak(button.dataset.speak || '', {
+     label: button.dataset.label || button.dataset.speak || 'vocabulary item',
+     row,
+     mode: button.dataset.mode || 'word'
+    });
+    return;
+   }
+   if (event.target.closest('#pronunciation-play-visible')) {
+    const words = Array.from(document.querySelectorAll('.vocab-level-block:not([hidden]) tbody tr:not([hidden])'))
+     .map(row => ({ text: row.dataset.word || '', label: row.dataset.word || '', row }))
+     .filter(item => item.text);
+    if (!words.length) { this.setPronunciationStatus('No visible vocabulary items to play.', 'error'); return; }
+    this.speakQueue(words);
+    return;
+   }
+   if (event.target.closest('#pronunciation-stop')) this.stopSpeech('Playback stopped.');
+  });
+ },
+ getSpeechVoice(lang) {
+  if (!('speechSynthesis' in window)) return null;
+  const voices = this.state.preferences.availableVoices || window.speechSynthesis.getVoices();
+  const exact = voices.find(voice => voice.lang && voice.lang.toLowerCase() === lang.toLowerCase());
+  const family = voices.find(voice => voice.lang && voice.lang.toLowerCase().startsWith(lang.slice(0, 2).toLowerCase()));
+  return exact || family || voices.find(voice => voice.default) || null;
+ },
+ clearSpeakingHighlight() {
+  document.querySelectorAll('.vocab-table tbody tr.is-speaking').forEach(row => row.classList.remove('is-speaking'));
+ },
+ setPronunciationStatus(message, state = 'idle') {
+  const status = document.getElementById('pronunciation-status');
+  if (status) { status.textContent = message; status.dataset.state = state; }
+ },
+ stopSpeech(message = 'Ready. Select a pronunciation button in the vocabulary bank.') {
+  if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+  this.state.speechQueueToken = (this.state.speechQueueToken || 0) + 1;
+  this.clearSpeakingHighlight();
+  this.setPronunciationStatus(message, 'idle');
+ },
+ speak(text, options = {}) {
+  if (!text) return;
+  if (!('speechSynthesis' in window)) {
+   this.setPronunciationStatus('Speech synthesis is not available in this browser.', 'error');
+   this.showToast('Speech synthesis is not available in this browser.');
+   return;
+  }
+  window.speechSynthesis.cancel();
+  this.state.speechQueueToken = (this.state.speechQueueToken || 0) + 1;
+  const utterance = new SpeechSynthesisUtterance(text);
+  const lang = this.state.preferences.pronunciationLang || 'en-GB';
+  utterance.lang = lang;
+  utterance.rate = Number(this.state.preferences.pronunciationRate) || 0.88;
+  utterance.pitch = 1;
+  utterance.volume = 1;
+  const voice = this.getSpeechVoice(lang);
+  if (voice) utterance.voice = voice;
+  this.clearSpeakingHighlight();
+  if (options.row) options.row.classList.add('is-speaking');
+  const label = options.label || text;
+  const modeLabel = options.mode === 'example' ? 'Example' : 'Word';
+  this.setPronunciationStatus(`${modeLabel}: ${label}`, 'speaking');
+  utterance.onend = () => {
+   this.clearSpeakingHighlight();
+   this.setPronunciationStatus(`Finished: ${label}`, 'idle');
+  };
+  utterance.onerror = event => {
+   this.clearSpeakingHighlight();
+   if (event.error !== 'canceled' && event.error !== 'interrupted') this.setPronunciationStatus('Pronunciation playback could not be completed.', 'error');
+  };
+  window.speechSynthesis.speak(utterance);
+ },
+ speakQueue(items) {
+  if (!('speechSynthesis' in window)) {
+   this.setPronunciationStatus('Speech synthesis is not available in this browser.', 'error');
+   return;
+  }
+  window.speechSynthesis.cancel();
+  const token = (this.state.speechQueueToken || 0) + 1;
+  this.state.speechQueueToken = token;
+  const lang = this.state.preferences.pronunciationLang || 'en-GB';
+  const rate = Number(this.state.preferences.pronunciationRate) || 0.88;
+  const voice = this.getSpeechVoice(lang);
+  const playAt = index => {
+   if (this.state.speechQueueToken !== token) return;
+   if (index >= items.length) {
+    this.clearSpeakingHighlight();
+    this.setPronunciationStatus(`Finished playing ${items.length} visible vocabulary items.`, 'idle');
+    return;
+   }
+   const item = items[index];
+   this.clearSpeakingHighlight();
+   if (item.row) {
+    item.row.classList.add('is-speaking');
+    item.row.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+   }
+   this.setPronunciationStatus(`Word ${index + 1} of ${items.length}: ${item.label}`, 'speaking');
+   const utterance = new SpeechSynthesisUtterance(item.text);
+   utterance.lang = lang; utterance.rate = rate; utterance.pitch = 1; utterance.volume = 1;
+   if (voice) utterance.voice = voice;
+   utterance.onend = () => playAt(index + 1);
+   utterance.onerror = event => {
+    if (event.error === 'canceled' || event.error === 'interrupted') return;
+    playAt(index + 1);
+   };
+   window.speechSynthesis.speak(utterance);
+  };
+  playAt(0);
+ },
+ normalise(value) {
+  return String(value || '').trim().toLowerCase().replace(/[’‘]/g, "'").replace(/\s+/g, ' ').replace(/[.!?]+$/g, '');
+ },
+ updateScore() {
+  let earned = 0;
+  Object.values(this.state.score.activities).forEach(record => { earned += Number(record.earned || 0); });
+  this.state.score.earned = Math.max(0, Math.min(earned, this.state.score.possible));
+  const display = document.getElementById('global-score');
+  display.textContent = `Score: ${this.state.score.earned} / ${this.state.score.possible}`;
+ },
+ updateProgress() {
+  const total = this.state.progress.requiredItems.length;
+  const complete = this.state.progress.completedItems.size;
+  const percent = total ? Math.round((complete / total) * 100) : 0;
+  document.getElementById('progress-value').textContent = percent + '%';
+  document.getElementById('progress-fill').style.width = percent + '%';
+  const bar = document.getElementById('global-progress');
+  bar.setAttribute('aria-valuenow', String(percent));
+  document.querySelectorAll('.site-section[data-required]').forEach(section => {
+   const ids = section.dataset.required.split(',').filter(Boolean);
+   const done = ids.length > 0 && ids.every(id => this.state.progress.completedItems.has(id));
+   const link = document.querySelector(`.nav-link[data-section-id="${section.id}"]`);
+   if (link) link.classList.toggle('is-complete', done);
+  });
+  this.saveState();
+ },
+ setActivityScore(id, earned, possible, complete) {
+  this.state.score.activities[id] = { earned, possible, submitted: true };
+  if (complete) this.state.progress.completedItems.add(id); else this.state.progress.completedItems.delete(id);
+  this.updateScore(); this.updateProgress();
+ },
+ resetActivityState(id) {
+  delete this.state.score.activities[id];
+  this.state.progress.completedItems.delete(id);
+  this.updateScore(); this.updateProgress();
+ },
+ showToast(message) {
+  const region = document.getElementById('site-toast-region');
+  const toast = document.createElement('div'); toast.className = 'toast'; toast.textContent = message;
+  region.appendChild(toast); setTimeout(() => toast.remove(), 3200);
+ },
+ saveState() {
+  try {
+   const serializable = {
+    fontScale: this.state.preferences.fontScale,
+    pronunciationLang: this.state.preferences.pronunciationLang,
+    pronunciationRate: this.state.preferences.pronunciationRate,
+    score: this.state.score.activities,
+    completed: Array.from(this.state.progress.completedItems)
+   };
+   localStorage.setItem(this.storagePrefix + 'environment-vocabulary-state', JSON.stringify(serializable));
+  } catch (error) { }
+ },
+ loadState() {
+  try {
+   const raw = localStorage.getItem(this.storagePrefix + 'environment-vocabulary-state');
+   if (!raw) return;
+   const saved = JSON.parse(raw);
+   if (typeof saved.fontScale === 'number') {
+    this.state.preferences.fontScale = Math.min(1.25, Math.max(.9, saved.fontScale));
+    document.documentElement.style.fontSize = (18 * this.state.preferences.fontScale) + 'px';
+   }
+   if (saved.pronunciationLang === 'en-GB' || saved.pronunciationLang === 'en-US') this.state.preferences.pronunciationLang = saved.pronunciationLang;
+   if (typeof saved.pronunciationRate === 'number') this.state.preferences.pronunciationRate = Math.min(1, Math.max(.65, saved.pronunciationRate));
+   const accent = document.getElementById('pronunciation-accent'); if (accent) accent.value = this.state.preferences.pronunciationLang;
+   const speed = document.getElementById('pronunciation-speed'); if (speed) speed.value = String(this.state.preferences.pronunciationRate);
+   if (saved.score && typeof saved.score === 'object') this.state.score.activities = saved.score;
+   if (Array.isArray(saved.completed)) this.state.progress.completedItems = new Set(saved.completed);
+   Object.entries(this.state.score.activities).forEach(([id, record]) => {
+    const card = document.querySelector(`[data-activity-id="${id}"]`);
+    if (!card) return;
+    const score = card.querySelector('.activity-score');
+    if (score && Number(card.dataset.possible) > 0) score.textContent = `Score: ${record.earned} / ${record.possible}`;
+    const feedback = card.querySelector('.activity-card__feedback');
+    if (feedback) { feedback.className = 'activity-card__feedback feedback feedback--info'; feedback.textContent = 'Previous result restored. Answer fields are not stored.'; }
+   });
+  } catch (error) { }
+ },
+ resetSite() {
+  if (!window.confirm('Reset all answers, scores, progress, and lesson preferences?')) return;
+  this.stopSpeech();
+  Object.values(this.registeredModules).forEach(module => { try { if (module.reset) module.reset(); } catch (error) { } });
+  try {
+   Object.keys(localStorage).filter(key => key.startsWith(this.storagePrefix)).forEach(key => localStorage.removeItem(key));
+  } catch (error) { }
+  this.state.score.activities = {};
+  this.state.progress.completedItems = new Set();
+  this.state.preferences.fontScale = 1;
+  this.state.preferences.pronunciationLang = 'en-GB';
+  this.state.preferences.pronunciationRate = 0.88;
+  const accent = document.getElementById('pronunciation-accent'); if (accent) accent.value = 'en-GB';
+  const speed = document.getElementById('pronunciation-speed'); if (speed) speed.value = '0.88';
+  document.documentElement.style.fontSize = '18px';
+  this.updateScore(); this.updateProgress();
+  document.getElementById('lesson-overview').scrollIntoView({behavior: 'smooth'});
+  this.showToast('Lesson reset.');
+ }
+};
+
+LearningSite.modules.vocabulary = {
+ init() {
+  this.renderVocabulary();
+  this.renderActivities();
+  this.bindEvents();
+ },
+ renderVocabulary() {
+  const container = document.getElementById('vocab-tables');
+  Object.entries(VOCAB_DATA).forEach(([level, rows]) => {
+   const wrapper = document.createElement('div'); wrapper.className = 'scroll-container vocab-level-block'; wrapper.dataset.level = level;
+   const table = document.createElement('table'); table.className = 'vocab-table';
+   const caption = document.createElement('caption'); caption.textContent = `${level} Vocabulary Bank — ${rows.length} items`; table.appendChild(caption);
+   table.innerHTML += '<thead><tr><th scope="col">No.</th><th scope="col">Word / term and IPA</th><th scope="col">Part of speech</th><th scope="col">Vietnamese meaning</th><th scope="col">Model sentence</th><th scope="col">Pronunciation</th></tr></thead>';
+   const tbody = document.createElement('tbody');
+   const offset = level === 'B1' ? 0 : VOCAB_DATA.B1.length;
+   rows.forEach((row, index) => {
+    const tr = document.createElement('tr');
+    tr.dataset.search = `${row.join(' ')} ${PRONUNCIATION_DATA[row[0]] || ''}`.toLowerCase();
+    tr.dataset.level = level;
+    tr.dataset.word = row[0];
+    const numberCell = document.createElement('td'); numberCell.textContent = String(offset + index + 1); tr.appendChild(numberCell);
+    const wordCell = document.createElement('td'); wordCell.className = 'vocab-word';
+    const term = document.createElement('span'); term.className = 'vocab-word__term'; term.textContent = row[0];
+    const ipa = document.createElement('span'); ipa.className = 'vocab-ipa'; ipa.textContent = PRONUNCIATION_DATA[row[0]] || '';
+    wordCell.append(term, ipa); tr.appendChild(wordCell);
+    const partCell = document.createElement('td'); partCell.textContent = row[1]; tr.appendChild(partCell);
+    const meaningCell = document.createElement('td'); meaningCell.textContent = row[2]; tr.appendChild(meaningCell);
+    const exampleCell = document.createElement('td'); exampleCell.className = 'vocab-example'; exampleCell.textContent = row[3]; tr.appendChild(exampleCell);
+    const listenCell = document.createElement('td');
+    const buttons = document.createElement('div'); buttons.className = 'pronunciation-buttons';
+    const wordButton = document.createElement('button');
+    wordButton.type = 'button'; wordButton.className = 'btn btn--secondary speak-btn'; wordButton.dataset.speak = row[0]; wordButton.dataset.label = row[0]; wordButton.dataset.mode = 'word';
+    wordButton.setAttribute('aria-label', `Listen to the word or term ${row[0]}`); wordButton.textContent = '🔊 Word';
+    const exampleButton = document.createElement('button');
+    exampleButton.type = 'button'; exampleButton.className = 'btn btn--secondary speak-btn'; exampleButton.dataset.speak = row[3]; exampleButton.dataset.label = row[0]; exampleButton.dataset.mode = 'example';
+    exampleButton.setAttribute('aria-label', `Listen to the example sentence for ${row[0]}`); exampleButton.textContent = '💬 Example';
+    buttons.append(wordButton, exampleButton); listenCell.appendChild(buttons); tr.appendChild(listenCell); tbody.appendChild(tr);
+   });
+   table.appendChild(tbody); wrapper.appendChild(table); container.appendChild(wrapper);
+  });
+ },
+ renderActivities() {
+  ACTIVITY_DATA.forEach(activity => {
+   const target = activity.num <= 5 ? 'activities-1-5' : activity.num <= 10 ? 'activities-6-10' : activity.num <= 15 ? 'activities-11-15' : 'activities-16-20';
+   document.getElementById(target).appendChild(this.createActivity(activity));
+  });
+ },
+ createActivity(activity) {
+  const article = document.createElement('article');
+  article.className = 'activity-card'; article.dataset.activityId = activity.id; article.dataset.activityType = activity.type; article.dataset.possible = activity.possible;
+  const header = document.createElement('header'); header.className = 'activity-card__header';
+  const text = document.createElement('div');
+  const num = document.createElement('span'); num.className = 'activity-number'; num.textContent = `Exercise ${activity.num}`;
+  const title = document.createElement('h3'); title.textContent = activity.title;
+  const instructions = document.createElement('p'); instructions.textContent = activity.instructions;
+  text.append(num, title, instructions);
+  if (activity.note) { const note = document.createElement('p'); note.className = 'activity-note'; note.textContent = activity.note; text.appendChild(note); }
+  const points = document.createElement('span'); points.className = 'badge badge--neutral activity-points'; points.textContent = activity.possible ? `${activity.possible} points` : 'Self-assessment';
+  header.append(text, points); article.appendChild(header);
+  const content = document.createElement('div'); content.className = 'activity-card__content stack';
+  activity.items.forEach((item, index) => content.appendChild(this.createQuestion(activity, item, index + 1)));
+  article.appendChild(content);
+  const actions = document.createElement('div'); actions.className = 'activity-card__actions button-group';
+  if (activity.type === 'writing') {
+   actions.append(this.makeButton('Show answer','btn btn--secondary show-model'), this.makeButton('Mark complete','btn btn--primary mark-complete'), this.makeButton('Reset activity','btn btn--secondary reset-activity'));
+  } else {
+   actions.append(this.makeButton('Check answers','btn btn--primary check-activity'), this.makeButton('Reset activity','btn btn--secondary reset-activity'));
+  }
+  article.appendChild(actions);
+  const score = document.createElement('div'); score.className = 'activity-score'; score.setAttribute('aria-live','polite'); score.textContent = activity.possible ? `Score: 0 / ${activity.possible}` : 'Completion: not marked'; article.appendChild(score);
+  const feedback = document.createElement('div'); feedback.className = 'activity-card__feedback feedback feedback--info'; feedback.setAttribute('aria-live','polite'); feedback.textContent = 'Complete the activity, then use the controls above.'; article.appendChild(feedback);
+  return article;
+ },
+ makeButton(label, className) { const button = document.createElement('button'); button.type = 'button'; button.className = className; button.textContent = label; return button; },
+ createQuestion(activity, item, number) {
+  const qid = `${activity.id}-q${number}`;
+  if (activity.type === 'mcq') {
+   const [prompt, options, answer] = item;
+   const fieldset = document.createElement('fieldset'); fieldset.className = 'question radio-question'; fieldset.dataset.questionId = qid; fieldset.dataset.answer = answer;
+   fieldset.dataset.displayAnswer = options.find(option => option[0] === answer).join('. ');
+   const legend = document.createElement('legend'); legend.className = 'form-label'; legend.innerHTML = `<span class="question-number">${number}.</span> `; legend.appendChild(document.createTextNode(prompt)); fieldset.appendChild(legend);
+   const list = document.createElement('div'); list.className = 'option-list';
+   options.forEach(option => {
+    const label = document.createElement('label'); label.className = 'option-item'; label.htmlFor = `${qid}-${option[0].toLowerCase()}`;
+    const input = document.createElement('input'); input.type = 'radio'; input.id = label.htmlFor; input.name = qid; input.value = option[0];
+    const span = document.createElement('span'); const strong = document.createElement('strong'); strong.textContent = option[0] + '. '; span.append(strong, document.createTextNode(option[1])); label.append(input, span); list.appendChild(label);
+   });
+   fieldset.append(list, this.feedbackElement(qid)); return fieldset;
+  }
+  const wrapper = document.createElement('div'); wrapper.className = activity.type === 'writing' ? 'question writing-question' : 'question'; wrapper.dataset.questionId = qid;
+  const label = document.createElement('label'); label.className = 'form-label'; label.htmlFor = qid; label.innerHTML = `<span class="question-number">${number}.</span> `; label.appendChild(document.createTextNode(item[0])); wrapper.appendChild(label);
+  if (activity.type === 'select') {
+   const answer = item[1]; wrapper.dataset.displayAnswer = (activity.choices.find(choice => choice[0] === answer) || [answer,answer])[1];
+   const select = document.createElement('select'); select.id = qid; select.className = 'form-control answer-control'; select.dataset.answer = answer;
+   const blank = document.createElement('option'); blank.value = ''; blank.textContent = 'Choose an answer'; select.appendChild(blank);
+   activity.choices.forEach(choice => { const option = document.createElement('option'); option.value = choice[0]; option.textContent = choice[1]; select.appendChild(option); }); wrapper.appendChild(select);
+  } else if (activity.type === 'writing') {
+   const textarea = document.createElement('textarea'); textarea.id = qid; textarea.className = 'form-control writing-response'; textarea.rows = 3; textarea.placeholder = 'Rewrite the sentence here'; wrapper.appendChild(textarea);
+   const model = document.createElement('div'); model.className = 'model-answer hidden'; const strong = document.createElement('strong'); strong.textContent = 'Suggested answer: '; model.append(strong, document.createTextNode(item[1])); wrapper.appendChild(model);
+  } else {
+   const accepted = item[1]; wrapper.dataset.displayAnswer = accepted[0];
+   const input = document.createElement('input'); input.id = qid; input.className = 'form-control answer-control'; input.type = 'text'; input.autocomplete = 'off'; input.dataset.answers = accepted.join('||'); input.placeholder = activity.num === 20 ? 'Complete the word or term' : 'Type your answer'; wrapper.appendChild(input);
+  }
+  if (activity.type !== 'writing') wrapper.appendChild(this.feedbackElement(qid));
+  return wrapper;
+ },
+ feedbackElement(id) { const feedback = document.createElement('div'); feedback.className = 'question-feedback'; feedback.id = id + '-feedback'; feedback.setAttribute('aria-live','polite'); return feedback; },
+ bindEvents() {
+  document.addEventListener('click', event => {
+   const check = event.target.closest('.check-activity'); if (check) this.checkActivity(check.closest('.activity-card'));
+   const reset = event.target.closest('.reset-activity'); if (reset) this.resetActivity(reset.closest('.activity-card'));
+   const show = event.target.closest('.show-model'); if (show) this.toggleModels(show.closest('.activity-card'), show);
+   const mark = event.target.closest('.mark-complete'); if (mark) this.markComplete(mark.closest('.activity-card'));
+  });
+  const search = document.getElementById('vocab-search'); const level = document.getElementById('vocab-level');
+  const filter = () => this.filterVocabulary(search.value, level.value);
+  search.addEventListener('input', filter); level.addEventListener('change', filter);
+  document.getElementById('reset-site').addEventListener('click', () => LearningSite.resetSite());
+  document.getElementById('print-lesson').addEventListener('click', () => window.print());
+ },
+ checkActivity(card) {
+  let earned = 0; let unanswered = 0;
+  const questions = Array.from(card.querySelectorAll('.question'));
+  questions.forEach(question => {
+   question.classList.remove('is-correct','is-incorrect','is-unanswered');
+   const feedback = question.querySelector('.question-feedback');
+   let value = ''; let correct = false;
+   if (question.classList.contains('radio-question')) {
+    const selected = question.querySelector('input[type="radio"]:checked'); value = selected ? selected.value : ''; correct = value === question.dataset.answer;
+   } else {
+    const control = question.querySelector('.answer-control'); value = control ? control.value : '';
+    if (control && control.dataset.answer !== undefined) correct = value === control.dataset.answer;
+    else if (control) { const accepted = (control.dataset.answers || '').split('||').map(answer => LearningSite.normalise(answer)); correct = accepted.includes(LearningSite.normalise(value)); }
+   }
+   const expected = question.dataset.displayAnswer || '';
+   if (!String(value).trim()) { unanswered += 1; question.classList.add('is-unanswered'); feedback.textContent = `Please answer this question. Expected answer: ${expected}`; }
+   else if (correct) { earned += 1; question.classList.add('is-correct'); feedback.textContent = '✓ Correct!'; }
+   else { question.classList.add('is-incorrect'); feedback.textContent = `✕ Not quite. Expected answer: ${expected}`; }
+  });
+  const possible = Number(card.dataset.possible || questions.length);
+  card.querySelector('.activity-score').textContent = `Score: ${earned} / ${possible}`;
+  const overall = card.querySelector('.activity-card__feedback');
+  const complete = unanswered === 0;
+  if (!complete) { overall.className = 'activity-card__feedback feedback feedback--warning'; overall.textContent = `Please answer ${unanswered} unanswered question${unanswered === 1 ? '' : 's'}. Your current score has been recorded.`; }
+  else if (earned === possible) { overall.className = 'activity-card__feedback feedback feedback--correct'; overall.textContent = '✓ Correct! Activity completed.'; }
+  else { overall.className = 'activity-card__feedback feedback feedback--partial'; overall.textContent = `△ Partly correct. Activity completed with ${earned} of ${possible} points.`; }
+  LearningSite.setActivityScore(card.dataset.activityId, earned, possible, complete);
+ },
+ resetActivity(card) {
+  card.querySelectorAll('input[type="text"], textarea').forEach(input => { input.value = ''; });
+  card.querySelectorAll('select').forEach(select => { select.value = ''; });
+  card.querySelectorAll('input[type="radio"]').forEach(radio => { radio.checked = false; });
+  card.querySelectorAll('.question').forEach(question => question.classList.remove('is-correct','is-incorrect','is-unanswered'));
+  card.querySelectorAll('.question-feedback').forEach(feedback => { feedback.textContent = ''; });
+  card.querySelectorAll('.model-answer').forEach(model => model.classList.add('hidden'));
+  const show = card.querySelector('.show-model'); if (show) { show.textContent = 'Show answer'; show.setAttribute('aria-expanded','false'); }
+  const possible = Number(card.dataset.possible || 0);
+  card.querySelector('.activity-score').textContent = possible ? `Score: 0 / ${possible}` : 'Completion: not marked';
+  const overall = card.querySelector('.activity-card__feedback'); overall.className = 'activity-card__feedback feedback feedback--info'; overall.textContent = 'Complete the activity, then use the controls above.';
+  LearningSite.resetActivityState(card.dataset.activityId);
+ },
+ toggleModels(card, button) {
+  const models = Array.from(card.querySelectorAll('.model-answer')); const willShow = models.some(model => model.classList.contains('hidden'));
+  models.forEach(model => model.classList.toggle('hidden', !willShow)); button.textContent = willShow ? 'Hide answer' : 'Show answer'; button.setAttribute('aria-expanded', String(willShow));
+ },
+ markComplete(card) {
+  const responses = Array.from(card.querySelectorAll('.writing-response')); const blank = responses.filter(response => !response.value.trim()).length;
+  const score = card.querySelector('.activity-score'); const feedback = card.querySelector('.activity-card__feedback');
+  if (blank > 0) { feedback.className = 'activity-card__feedback feedback feedback--warning'; feedback.textContent = `Complete all rewrites before marking the activity complete. ${blank} response${blank === 1 ? '' : 's'} still blank.`; return; }
+  score.textContent = 'Completion: marked complete'; feedback.className = 'activity-card__feedback feedback feedback--correct'; feedback.textContent = '✓ Activity completed. Compare your rewrites with the suggested answers.';
+  LearningSite.state.progress.completedItems.add(card.dataset.activityId); LearningSite.updateProgress();
+ },
+ filterVocabulary(term, level) {
+  const query = LearningSite.normalise(term); let visible = 0;
+  document.querySelectorAll('.vocab-level-block').forEach(block => {
+   const levelMatch = level === 'all' || block.dataset.level === level; let rowsVisible = 0;
+   block.querySelectorAll('tbody tr').forEach(row => { const match = levelMatch && (!query || row.dataset.search.includes(query)); row.hidden = !match; if (match) { visible += 1; rowsVisible += 1; } });
+   block.hidden = rowsVisible === 0;
+  });
+  document.getElementById('vocab-empty').style.display = visible === 0 ? 'block' : 'none';
+ },
+ reset() { LearningSite.stopSpeech(); document.querySelectorAll('.activity-card').forEach(card => this.resetActivity(card)); document.getElementById('vocab-search').value = ''; document.getElementById('vocab-level').value = 'all'; this.filterVocabulary('', 'all'); },
+ getState() { return {}; },
+ restoreState() { }
+};
+
+LearningSite.registerModule({
+ id: 'vocabulary', title: 'Environment Vocabulary',
+ sectionIds: ['vocabulary-bank','practice-1-5','practice-6-10','practice-11-15','practice-16-20','lesson-summary'],
+ requiredCompletionItems: ACTIVITY_DATA.map(activity => activity.id),
+ init() { LearningSite.modules.vocabulary.init(); },
+ reset() { LearningSite.modules.vocabulary.reset(); },
+ getState() { return LearningSite.modules.vocabulary.getState(); },
+ restoreState(savedState) { LearningSite.modules.vocabulary.restoreState(savedState); }
+});
+
+document.addEventListener('DOMContentLoaded', () => LearningSite.init());
+</script>
+</body>
+</html>
